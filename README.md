@@ -35,7 +35,7 @@ The application uses Hugging Face embeddings, Chroma vector storage, Ollama, and
 ## Project Structure
 
 ```text
-html-mistral-updated/
+flask-rag-pdf-chatbot-ollama-chromadb/
 │
 ├── static/
 │   ├── scripts.js
