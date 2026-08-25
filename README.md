@@ -59,13 +59,13 @@ html-mistral-updated/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Um-E-Salma/flask-rag-pdf-chatbot-ollama-chromadb.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd html-mistral-updated
+cd flask-rag-pdf-chatbot-ollama-chromadb
 ```
 
 ### 3. Create and activate a virtual environment
