@@ -19,6 +19,8 @@ The application uses Hugging Face embeddings, Chroma vector storage, Ollama, and
 * Secure file handling using `secure_filename`
 * Responsive web interface built with HTML, CSS, and JavaScript
 
+![Project Screenshot](screenshot.png)
+
 ## Technologies Used
 
 * **Flask** — Backend web framework
